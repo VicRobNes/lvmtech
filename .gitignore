@@ -1,0 +1,16 @@
+# GCP credentials - NEVER commit these
+*-credentials.json
+*-key.json
+service-account*.json
+application_default_credentials.json
+
+# gcloud local config
+.gcloud/
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db

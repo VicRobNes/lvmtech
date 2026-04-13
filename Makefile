@@ -1,4 +1,4 @@
-.PHONY: setup verify vms bq-datasets alloydb-clusters buckets apis whoami
+.PHONY: setup verify vms bq-datasets alloydb-clusters buckets apis whoami sample
 
 # Run the full GCP setup
 # Usage: make setup PROJECT=my-project-id
@@ -40,3 +40,7 @@ buckets:
 # List enabled APIs
 apis:
 	@gcloud services list --enabled --format="table(name, title)"
+
+# Regenerate the sample flight-record image
+sample:
+	@python samples/flight_record_ac992.py
